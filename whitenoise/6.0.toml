@@ -1,0 +1,22 @@
+docs = "https://whitenoise.readthedocs.io/en/stable/django.html"
+next_steps = [
+    "Run `python manage.py collectstatic` when you deploy.",
+    "Tests that render `{% static %}` need collected files, or a different staticfiles storage.",
+]
+
+[[apps]]
+value = "whitenoise.runserver_nostatic"
+before = ["django.contrib.staticfiles"]
+
+[[middleware]]
+value = "whitenoise.middleware.WhiteNoiseMiddleware"
+after = [
+    "django.middleware.security.SecurityMiddleware",
+    "corsheaders.middleware.CorsMiddleware",
+]
+
+[settings]
+STATIC_ROOT = { project_path = "staticfiles" }
+
+[merge.STORAGES.staticfiles]
+BACKEND = "whitenoise.storage.CompressedManifestStaticFilesStorage"

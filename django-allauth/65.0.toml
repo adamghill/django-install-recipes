@@ -1,0 +1,26 @@
+docs = "https://docs.allauth.org/en/latest/installation/quickstart.html"
+next_steps = [
+    "Run `python manage.py migrate`.",
+    "For social login, install `django-allauth[socialaccount]` and add its apps.",
+]
+
+[[apps]]
+value = "allauth"
+
+[[apps]]
+value = "allauth.account"
+
+[[middleware]]
+value = "allauth.account.middleware.AccountMiddleware"
+after = ["django.contrib.auth.middleware.AuthenticationMiddleware"]
+otherwise = "last"
+
+[[lists.AUTHENTICATION_BACKENDS]]
+value = "allauth.account.auth_backends.AuthenticationBackend"
+
+[[urls]]
+route = "accounts/"
+include = "allauth.urls"
+
+[[test]]
+url = "/accounts/login/"

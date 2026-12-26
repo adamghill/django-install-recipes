@@ -1,0 +1,16 @@
+docs = "https://github.com/adamchainz/django-cors-headers#setup"
+next_steps = ["Add the origins that may call your site to CORS_ALLOWED_ORIGINS."]
+
+[[apps]]
+value = "corsheaders"
+
+[[middleware]]
+value = "corsheaders.middleware.CorsMiddleware"
+before = [
+    "django.middleware.common.CommonMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
+]
+otherwise = "first"
+
+[settings]
+CORS_ALLOWED_ORIGINS = []

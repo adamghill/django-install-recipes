@@ -1,0 +1,8 @@
+docs = "https://django-htmx.readthedocs.io/en/latest/installation.html"
+next_steps = ["Add htmx itself to your base template."]
+
+[[apps]]
+value = "django_htmx"
+
+[[middleware]]
+value = "django_htmx.middleware.HtmxMiddleware"

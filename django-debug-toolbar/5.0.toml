@@ -1,0 +1,16 @@
+docs = "https://django-debug-toolbar.readthedocs.io/en/latest/installation.html"
+next_steps = ["The toolbar only shows when DEBUG is True and the request is from INTERNAL_IPS."]
+
+[[apps]]
+value = "debug_toolbar"
+
+[[middleware]]
+value = "debug_toolbar.middleware.DebugToolbarMiddleware"
+after = ["django.middleware.gzip.GZipMiddleware"]
+otherwise = "first"
+
+[settings]
+INTERNAL_IPS = ["127.0.0.1"]
+
+[[urls]]
+extend = "debug_toolbar.toolbar.debug_toolbar_urls"
