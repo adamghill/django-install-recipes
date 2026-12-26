@@ -1,6 +1,5 @@
 docs = "https://docs.allauth.org/en/latest/installation/quickstart.html"
 next_steps = [
-    "Run `python manage.py migrate`.",
     "For social login, install `django-allauth[socialaccount]` and add its apps.",
 ]
 
