@@ -1,0 +1,19 @@
+docs = "https://github.com/korfuri/django-prometheus#quickstart"
+next_steps = ["Everyone can see /metrics. Block it from outside of your network."]
+
+[[apps]]
+value = "django_prometheus"
+
+[[middleware]]
+value = "django_prometheus.middleware.PrometheusBeforeMiddleware"
+keep = "first"
+
+[[middleware]]
+value = "django_prometheus.middleware.PrometheusAfterMiddleware"
+keep = "last"
+
+[[urls]]
+include = "django_prometheus.urls"
+
+[[test]]
+url = "/metrics"

@@ -1,0 +1,11 @@
+docs = "https://django-celery-beat.readthedocs.io/en/latest/"
+next_steps = [
+    "This needs a Celery app that reads settings with `namespace=\"CELERY\"`: https://docs.celeryq.dev/en/stable/django/first-steps-with-django.html",
+    "Run `celery -A <your project> beat`.",
+]
+
+[[apps]]
+value = "django_celery_beat"
+
+[settings]
+CELERY_BEAT_SCHEDULER = "django_celery_beat.schedulers:DatabaseScheduler"

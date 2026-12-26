@@ -1,0 +1,11 @@
+docs = "https://django-csp.readthedocs.io/en/3.8/configuration.html"
+next_steps = [
+    "This only reports what would be blocked, in the console of the browser. When that is empty, remove CSP_REPORT_ONLY.",
+]
+
+[[middleware]]
+value = "csp.middleware.CSPMiddleware"
+
+[settings]
+CSP_DEFAULT_SRC = ["'self'"]
+CSP_REPORT_ONLY = true

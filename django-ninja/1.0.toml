@@ -1,0 +1,4 @@
+docs = "https://django-ninja.dev/"
+next_steps = [
+    "Create a file with `api = NinjaAPI()`, and add `path(\"api/\", api.urls)` to your urls.",
+]

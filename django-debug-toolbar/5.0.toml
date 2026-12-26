@@ -6,7 +6,10 @@ value = "debug_toolbar"
 
 [[middleware]]
 value = "debug_toolbar.middleware.DebugToolbarMiddleware"
-after = ["django.middleware.gzip.GZipMiddleware"]
+after = [
+    "django.middleware.gzip.GZipMiddleware",
+    "django_prometheus.middleware.PrometheusBeforeMiddleware",
+]
 otherwise = "first"
 
 [settings]

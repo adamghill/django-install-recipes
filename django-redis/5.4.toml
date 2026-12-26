@@ -1,0 +1,6 @@
+docs = "https://github.com/jazzband/django-redis#user-guide"
+next_steps = ["Change LOCATION in CACHES if Redis isn't on this computer."]
+
+[merge.CACHES.default]
+BACKEND = "django_redis.cache.RedisCache"
+LOCATION = "redis://127.0.0.1:6379/1"

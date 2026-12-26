@@ -1,0 +1,26 @@
+docs = "https://drf-spectacular.readthedocs.io/en/latest/readme.html"
+next_steps = ["Set TITLE and VERSION of your API in SPECTACULAR_SETTINGS."]
+requires = ["djangorestframework"]
+
+[[apps]]
+value = "drf_spectacular"
+
+[merge.REST_FRAMEWORK]
+DEFAULT_SCHEMA_CLASS = "drf_spectacular.openapi.AutoSchema"
+
+[[urls]]
+route = "api/schema/"
+view = "drf_spectacular.views.SpectacularAPIView"
+name = "schema"
+
+[[urls]]
+route = "api/schema/swagger-ui/"
+view = "drf_spectacular.views.SpectacularSwaggerView"
+name = "swagger-ui"
+options = { url_name = "schema" }
+
+[[test]]
+url = "/api/schema/"
+
+[[test]]
+url = "/api/schema/swagger-ui/"

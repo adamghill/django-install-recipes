@@ -1,0 +1,13 @@
+docs = "https://django-oauth-toolkit.readthedocs.io/en/latest/install.html"
+
+[[apps]]
+value = "oauth2_provider"
+
+[[urls]]
+route = "o/"
+include = "oauth2_provider.urls"
+
+# Sends you to the page to log in
+[[test]]
+url = "/o/applications/"
+status = 302

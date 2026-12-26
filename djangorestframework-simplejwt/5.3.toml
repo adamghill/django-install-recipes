@@ -1,0 +1,25 @@
+docs = "https://django-rest-framework-simplejwt.readthedocs.io/en/latest/getting_started.html"
+requires = ["djangorestframework"]
+
+# The first two are what Django REST framework uses without this setting
+[merge.REST_FRAMEWORK]
+DEFAULT_AUTHENTICATION_CLASSES = [
+    "rest_framework.authentication.SessionAuthentication",
+    "rest_framework.authentication.BasicAuthentication",
+    "rest_framework_simplejwt.authentication.JWTAuthentication",
+]
+
+[[urls]]
+route = "api/token/"
+view = "rest_framework_simplejwt.views.TokenObtainPairView"
+name = "token_obtain_pair"
+
+[[urls]]
+route = "api/token/refresh/"
+view = "rest_framework_simplejwt.views.TokenRefreshView"
+name = "token_refresh"
+
+# Only for POST
+[[test]]
+url = "/api/token/"
+status = 405

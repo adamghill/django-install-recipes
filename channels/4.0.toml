@@ -1,0 +1,13 @@
+docs = "https://channels.readthedocs.io/en/latest/installation.html"
+extras = ["daphne"]
+next_steps = [
+    "Add your websocket routes to `application` in asgi.py with `channels.routing.ProtocolTypeRouter`.",
+    "Set CHANNEL_LAYERS to send messages between consumers.",
+]
+
+[[apps]]
+value = "daphne"
+keep = "first"
+
+[settings]
+ASGI_APPLICATION = { project_module = "asgi.application" }

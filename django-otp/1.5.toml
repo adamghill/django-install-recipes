@@ -1,0 +1,15 @@
+docs = "https://django-otp-official.readthedocs.io/en/stable/overview.html"
+next_steps = ["This only verifies tokens. For pages to set them up, see django-two-factor-auth."]
+
+[[apps]]
+value = "django_otp"
+
+[[apps]]
+value = "django_otp.plugins.otp_totp"
+
+[[apps]]
+value = "django_otp.plugins.otp_static"
+
+[[middleware]]
+value = "django_otp.middleware.OTPMiddleware"
+after = ["django.contrib.auth.middleware.AuthenticationMiddleware"]

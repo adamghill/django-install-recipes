@@ -1,0 +1,9 @@
+docs = "https://django-simple-history.readthedocs.io/en/latest/quick_start.html"
+next_steps = ["Add `history = HistoricalRecords()` to the models to track."]
+
+[[apps]]
+value = "simple_history"
+
+[[middleware]]
+value = "simple_history.middleware.HistoryRequestMiddleware"
+after = ["django.contrib.auth.middleware.AuthenticationMiddleware"]

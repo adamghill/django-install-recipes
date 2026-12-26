@@ -1,0 +1,5 @@
+docs = "https://django-storages.readthedocs.io/en/latest/"
+next_steps = [
+    "Pick where to store files, and install its extra, like `django-storages[s3]`.",
+    "Set it in STORAGES, like `storages.backends.s3.S3Storage` as the BACKEND of `default`.",
+]

@@ -1,0 +1,19 @@
+docs = "https://python-social-auth.readthedocs.io/en/latest/configuration/django.html"
+next_steps = [
+    "Add a backend to AUTHENTICATION_BACKENDS, like `social_core.backends.google.GoogleOAuth2`, and its key and secret.",
+    "Set LOGIN_URL, LOGIN_REDIRECT_URL and LOGOUT_REDIRECT_URL.",
+]
+
+[[apps]]
+value = "social_django"
+
+[[middleware]]
+value = "social_django.middleware.SocialAuthExceptionMiddleware"
+after = [
+    "django.contrib.sessions.middleware.SessionMiddleware",
+    "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "django.contrib.messages.middleware.MessageMiddleware",
+]
+
+[[urls]]
+include = "social_django.urls"

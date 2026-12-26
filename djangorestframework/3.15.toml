@@ -1,0 +1,14 @@
+docs = "https://www.django-rest-framework.org/#installation"
+next_steps = [
+    "Everyone can use your API by default. Set DEFAULT_PERMISSION_CLASSES in REST_FRAMEWORK to change that.",
+]
+
+[[apps]]
+value = "rest_framework"
+
+[[urls]]
+route = "api-auth/"
+include = "rest_framework.urls"
+
+[[test]]
+url = "/api-auth/login/"

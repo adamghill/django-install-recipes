@@ -1,0 +1,10 @@
+docs = "https://django-celery-results.readthedocs.io/en/latest/getting_started.html"
+next_steps = [
+    "This needs a Celery app that reads settings with `namespace=\"CELERY\"`: https://docs.celeryq.dev/en/stable/django/first-steps-with-django.html",
+]
+
+[[apps]]
+value = "django_celery_results"
+
+[settings]
+CELERY_RESULT_BACKEND = "django-db"
