@@ -1,0 +1,4 @@
+docs = "https://github.com/typeddjango/django-stubs/tree/master/ext"
+next_steps = [
+    "Add `import django_stubs_ext` and `django_stubs_ext.monkeypatch()` to the top of your settings, to use types like `QuerySet[MyModel]` when the project runs.",
+]

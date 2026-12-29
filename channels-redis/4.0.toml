@@ -1,0 +1,9 @@
+docs = "https://github.com/django/channels_redis#usage"
+next_steps = [
+    "Change `hosts` in CHANNEL_LAYERS if Redis isn't on this computer.",
+    "This needs Channels to be configured too: run `django-install channels` if it isn't yet.",
+]
+
+[merge.CHANNEL_LAYERS.default]
+BACKEND = "channels_redis.core.RedisChannelLayer"
+CONFIG = { hosts = ["redis://localhost:6379"] }

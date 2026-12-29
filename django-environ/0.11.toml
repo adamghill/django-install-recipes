@@ -1,0 +1,6 @@
+docs = "https://django-environ.readthedocs.io/en/latest/quickstart.html"
+next_steps = [
+    "Add `import environ` and `env = environ.Env()` to your settings, and `environ.Env.read_env(BASE_DIR / \".env\")` below BASE_DIR.",
+    "Read a setting from the environment, like `SECRET_KEY = env(\"SECRET_KEY\")`.",
+    "Don't commit the `.env` file.",
+]
