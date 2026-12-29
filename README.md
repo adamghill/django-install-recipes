@@ -1,20 +1,20 @@
 # django-install-recipes
 
-Recipes for [django-install](https://github.com/adamghill/django-install), which installs a Django
-package and configures your project for it.
-
-> This is a copy for now. django-install doesn't read it yet, and recipes are changed and tested in
-> `src/django_install/recipes/` there.
+Recipes for `django-install`, which installs a Django package and configures your project for it.
+`django-install` isn't public yet. When it is, it uses the recipes on `main` here.
 
 A recipe is `<package>/<version>.toml`. The version is the oldest one of the package that the recipe
-works for, and it is used until the version of the next file. The keys are explained in the README of
-django-install.
+works for, and it is used until the version of the next file.
 
-To use a checkout of this repository:
+```toml
+docs = "https://whitenoise.readthedocs.io/"
 
-```bash
-django-install whitenoise --recipes ../django-install-recipes
+[[INSTALLED_APPS]]
+value = "whitenoise.runserver_nostatic"
+before = ["django.contrib.staticfiles"]
 ```
+
+A recipe is data, and can't contain code.
 
 ## License
 
