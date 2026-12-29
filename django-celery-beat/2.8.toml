@@ -4,7 +4,7 @@ next_steps = [
     "Run `celery -A <your project> beat`.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "django_celery_beat"
 
 [settings]

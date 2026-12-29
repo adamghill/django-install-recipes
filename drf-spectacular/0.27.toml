@@ -2,7 +2,7 @@ docs = "https://drf-spectacular.readthedocs.io/en/latest/readme.html"
 next_steps = ["Set TITLE and VERSION of your API in SPECTACULAR_SETTINGS."]
 requires = ["djangorestframework"]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "drf_spectacular"
 
 [merge.REST_FRAMEWORK]

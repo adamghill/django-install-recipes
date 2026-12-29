@@ -3,18 +3,18 @@ next_steps = [
     "For social login, install `django-allauth[socialaccount]` and add its apps.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "allauth"
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "allauth.account"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "allauth.account.middleware.AccountMiddleware"
 after = ["django.contrib.auth.middleware.AuthenticationMiddleware"]
 otherwise = "last"
 
-[[lists.AUTHENTICATION_BACKENDS]]
+[[AUTHENTICATION_BACKENDS]]
 value = "allauth.account.auth_backends.AuthenticationBackend"
 
 [[urls]]

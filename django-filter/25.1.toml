@@ -3,5 +3,5 @@ next_steps = [
     "With Django REST framework, add `django_filters.rest_framework.DjangoFilterBackend` to DEFAULT_FILTER_BACKENDS in REST_FRAMEWORK.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "django_filters"

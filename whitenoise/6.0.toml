@@ -4,11 +4,11 @@ next_steps = [
     "Tests that render `{% static %}` need collected files, or a different staticfiles storage.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "whitenoise.runserver_nostatic"
 before = ["django.contrib.staticfiles"]
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "whitenoise.middleware.WhiteNoiseMiddleware"
 after = [
     "django.middleware.security.SecurityMiddleware",

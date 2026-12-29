@@ -1,14 +1,14 @@
 docs = "https://django-axes.readthedocs.io/en/latest/2_installation.html"
 next_steps = ["Behind a proxy, configure how to find the IP address, or everyone has the same one."]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "axes"
 
-[[lists.AUTHENTICATION_BACKENDS]]
+[[AUTHENTICATION_BACKENDS]]
 value = "axes.backends.AxesStandaloneBackend"
 keep = "first"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "axes.middleware.AxesMiddleware"
 before = ["django_prometheus.middleware.PrometheusAfterMiddleware"]
 keep = "last"

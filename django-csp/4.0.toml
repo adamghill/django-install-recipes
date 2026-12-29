@@ -5,10 +5,10 @@ next_steps = [
 ]
 unless = ["CONTENT_SECURITY_POLICY"]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "csp"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "csp.middleware.CSPMiddleware"
 
 [settings.CONTENT_SECURITY_POLICY_REPORT_ONLY.DIRECTIVES]

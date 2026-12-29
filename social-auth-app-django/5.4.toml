@@ -4,10 +4,10 @@ next_steps = [
     "Set LOGIN_URL, LOGIN_REDIRECT_URL and LOGOUT_REDIRECT_URL.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "social_django"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "social_django.middleware.SocialAuthExceptionMiddleware"
 after = [
     "django.contrib.sessions.middleware.SessionMiddleware",

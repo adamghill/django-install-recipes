@@ -1,6 +1,6 @@
 docs = "https://django-oauth-toolkit.readthedocs.io/en/latest/install.html"
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "oauth2_provider"
 
 [[urls]]

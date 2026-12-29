@@ -3,7 +3,7 @@ next_steps = [
     "This needs a Celery app that reads settings with `namespace=\"CELERY\"`: https://docs.celeryq.dev/en/stable/django/first-steps-with-django.html",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "django_celery_results"
 
 [settings]

@@ -1,14 +1,14 @@
 docs = "https://github.com/korfuri/django-prometheus#quickstart"
 next_steps = ["Everyone can see /metrics. Block it from outside of your network."]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "django_prometheus"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "django_prometheus.middleware.PrometheusBeforeMiddleware"
 keep = "first"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "django_prometheus.middleware.PrometheusAfterMiddleware"
 keep = "last"
 

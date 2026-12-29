@@ -1,8 +1,8 @@
 docs = "https://django-structlog.readthedocs.io/en/latest/getting_started.html"
 next_steps = ["Set LOGGING and call `structlog.configure` in your settings. The docs have an example."]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "django_structlog"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "django_structlog.middlewares.RequestMiddleware"

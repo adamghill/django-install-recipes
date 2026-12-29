@@ -1,10 +1,10 @@
 docs = "https://django-debug-toolbar.readthedocs.io/en/latest/installation.html"
 next_steps = ["The toolbar only shows when DEBUG is True and the request is from INTERNAL_IPS."]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "debug_toolbar"
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "debug_toolbar.middleware.DebugToolbarMiddleware"
 after = [
     "django.middleware.gzip.GZipMiddleware",

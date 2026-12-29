@@ -36,7 +36,7 @@ unless = [
     "CSP_BLOCK_ALL_MIXED_CONTENT",
 ]
 
-[[middleware]]
+[[MIDDLEWARE]]
 value = "csp.middleware.CSPMiddleware"
 
 [settings]

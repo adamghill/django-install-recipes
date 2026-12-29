@@ -5,7 +5,7 @@ next_steps = [
     "Set CHANNEL_LAYERS to send messages between consumers.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "daphne"
 keep = "first"
 

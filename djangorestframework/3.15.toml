@@ -3,7 +3,7 @@ next_steps = [
     "Everyone can use your API by default. Set DEFAULT_PERMISSION_CLASSES in REST_FRAMEWORK to change that.",
 ]
 
-[[apps]]
+[[INSTALLED_APPS]]
 value = "rest_framework"
 
 [[urls]]
