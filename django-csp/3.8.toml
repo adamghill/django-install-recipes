@@ -1,6 +1,39 @@
 docs = "https://django-csp.readthedocs.io/en/3.8/configuration.html"
 next_steps = [
-    "This only reports what would be blocked, in the console of the browser. When that is empty, remove CSP_REPORT_ONLY.",
+    "A policy that this adds only reports what would be blocked, in the console of the browser. When that is empty, remove CSP_REPORT_ONLY.",
+]
+# With a policy that is enforced, CSP_REPORT_ONLY would turn that off
+unless = [
+    "CSP_DEFAULT_SRC",
+    "CSP_SCRIPT_SRC",
+    "CSP_SCRIPT_SRC_ATTR",
+    "CSP_SCRIPT_SRC_ELEM",
+    "CSP_IMG_SRC",
+    "CSP_OBJECT_SRC",
+    "CSP_MEDIA_SRC",
+    "CSP_FRAME_SRC",
+    "CSP_FONT_SRC",
+    "CSP_CONNECT_SRC",
+    "CSP_STYLE_SRC",
+    "CSP_STYLE_SRC_ATTR",
+    "CSP_STYLE_SRC_ELEM",
+    "CSP_BASE_URI",
+    "CSP_CHILD_SRC",
+    "CSP_FRAME_ANCESTORS",
+    "CSP_NAVIGATE_TO",
+    "CSP_FORM_ACTION",
+    "CSP_SANDBOX",
+    "CSP_REPORT_URI",
+    "CSP_REPORT_TO",
+    "CSP_MANIFEST_SRC",
+    "CSP_WORKER_SRC",
+    "CSP_PLUGIN_TYPES",
+    "CSP_PREFETCH_SRC",
+    "CSP_REQUIRE_SRI_FOR",
+    "CSP_REQUIRE_TRUSTED_TYPES_FOR",
+    "CSP_TRUSTED_TYPES",
+    "CSP_UPGRADE_INSECURE_REQUESTS",
+    "CSP_BLOCK_ALL_MIXED_CONTENT",
 ]
 
 [[middleware]]

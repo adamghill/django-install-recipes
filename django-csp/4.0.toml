@@ -1,8 +1,9 @@
 docs = "https://django-csp.readthedocs.io/en/latest/configuration.html"
 next_steps = [
-    "This only reports what would be blocked, in the console of the browser. When that is empty, rename the setting to CONTENT_SECURITY_POLICY.",
+    "A policy that this adds only reports what would be blocked, in the console of the browser. When that is empty, rename the setting to CONTENT_SECURITY_POLICY.",
     "Django 6.0 and up has this built in: https://docs.djangoproject.com/en/stable/ref/csp/",
 ]
+unless = ["CONTENT_SECURITY_POLICY"]
 
 [[apps]]
 value = "csp"
